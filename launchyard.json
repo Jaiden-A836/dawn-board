@@ -1,0 +1,84 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Dawn Board",
+    "slug": "dawn-board",
+    "genre": "workflow",
+    "seed": 989495240,
+    "os_target": "all",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "domain": {
+        "slot": "domain",
+        "id": "task_tracker",
+        "name": "Task Tracker",
+        "desc": "Prioritized actionable items"
+      },
+      "query": {
+        "slot": "query",
+        "id": "priority_sort",
+        "name": "Priority Sorter",
+        "desc": "Rank entries by urgency or count"
+      },
+      "storage": {
+        "slot": "storage",
+        "id": "json_store",
+        "name": "JSON Lines Store",
+        "desc": "Human-readable local file with one JSON object per line",
+        "extra": {
+          "file": "items.jsonl"
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "mono",
+        "name": "Monospace",
+        "desc": "Everything in a typewriter face",
+        "extra": {
+          "font": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+          "pad": "14px",
+          "radius": "4px",
+          "weight": "500"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "paper_warm",
+        "name": "Paper Warm",
+        "desc": "Amber on warm paper",
+        "extra": {
+          "accent": "#B45309",
+          "bg": "#FFFBEB",
+          "danger": "#B91C1C",
+          "text": "#3B2F1E"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": -11,
+      "list_limit": 36,
+      "tag_max": 24,
+      "title_max": 80,
+      "tone_shift": 4
+    },
+    "description": "Dawn Board is a workflow helper built in Rust that keeps a list of Task Tracker in a JSON Lines Store file and finds them with Priority Sorter. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "21fec5936829892be16fe2675512765b3df50ff7ee0e91c8a8d37416af4cef5d",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/main.rs",
+    "tests/cli.rs",
+    "README.md",
+    ".gitignore",
+    "src/gui.rs",
+    "src/app.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
